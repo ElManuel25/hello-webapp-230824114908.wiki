@@ -10,7 +10,7 @@ Para verificar la cobertura del código, utilizamos Jacoco. Asegúrate de haber 
 
 ![Jacoco Dependency](https://github.com/ElManuel25/hello-webapp-230824114908/assets/101070451/4661b70d-254a-47cc-a2a0-1796bab1b9db)
 
-Actualmente, el proyecto tiene una cobertura de pruebas del 72.64%.
+Actualmente, el proyecto tiene una cobertura de pruebas del 72.64%. Si quieres cambiar el umbral de aceptación de cobertura debes cambiar la opción que actualmente dice 70
 
 ![Code Coverage Azure](https://github.com/ElManuel25/hello-webapp-230824114908/assets/101070451/1f078429-96d5-472f-adf0-de3f6ab37e62)
 
