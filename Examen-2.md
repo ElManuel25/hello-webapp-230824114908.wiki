@@ -1,4 +1,5 @@
-Estarán aquí las instrucciones
+# instrucciones para el examen 2
+### Link del proyecto: https://gdlfsamuelemmanuel.azurewebsites.net
 
 
 # Cobertura de codigo
@@ -10,10 +11,25 @@ Luego aquí está la información de la cobertura y la verificación, en el esta
  
 
 ![Code coverage azure](https://github.com/ElManuel25/hello-webapp-230824114908/assets/101070451/1f078429-96d5-472f-adf0-de3f6ab37e62)
+
+Aqui los resultados del análisis de la cobertura:
 ![coverage results](https://github.com/ElManuel25/hello-webapp-230824114908/assets/101070451/debf85eb-8468-448c-b262-c0b710be10a9)
 
-### Ignorar pruebas que fallan
-Para verificar esto volvimos a agregar al código la prueba
+# Ignorar pruebas que fallan
+Para verificar esto volvimos a agregar al código la prueba [OwnerControllerTests.java](https://github.com/ElManuel25/hello-webapp-230824114908/blob/maven/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java) que está en el path src/test/java/org/springframework/samples/petclinic/owner
+
+Entonces si quieres verificar puedes descomentar las lineas 
+# #run: mvn clean install
+# #run: mvn test
+
+y comentar las líneas
+
+# run: mvn clean install -Dmaven.test.failure.ignore=true
+# run: mvn test -Dmaven.test.failure.ignore=true
+
+Esto resultará en que no se saltará la prueba que falla y por ende el despliegue se cancelará.
+
+
 ![ignore failed tests](https://github.com/ElManuel25/hello-webapp-230824114908/assets/101070451/6dbabf09-9e94-49c3-adfd-3bfcc066f88c)
 
 
