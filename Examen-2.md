@@ -23,7 +23,7 @@ Entonces si quieres verificar puedes descomentar las lineas:
  
 __#run: mvn clean install__
 
-__# #run: mvn test__
+__#run: mvn test__
 
 y comentar las líneas
 
