@@ -19,13 +19,13 @@ Aqui los resultados del análisis de la cobertura:
 Para verificar esto volvimos a agregar al código la prueba [OwnerControllerTests.java](https://github.com/ElManuel25/hello-webapp-230824114908/blob/maven/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java) que está en el path src/test/java/org/springframework/samples/petclinic/owner
 
 Entonces si quieres verificar puedes descomentar las lineas 
-# #run: mvn clean install
-# #run: mvn test
+__#run: mvn clean install__
+__# #run: mvn test__
 
 y comentar las líneas
 
-# run: mvn clean install -Dmaven.test.failure.ignore=true
-# run: mvn test -Dmaven.test.failure.ignore=true
+__run: mvn clean install -Dmaven.test.failure.ignore=true__
+__run: mvn test -Dmaven.test.failure.ignore=true__
 
 Esto resultará en que no se saltará la prueba que falla y por ende el despliegue se cancelará.
 
