@@ -1,4 +1,4 @@
-En este proyecto, hemos logrado desplegar nuestra aplicación PetClinic en contenedores Docker utilizando GitHub Container Registry (GHCR) y Azure Container Registry (ACR). Lo que nos permite tener nuestra aplicación empaquetada y lista para ser ejecutada en entornos de contenedores.
+Hemos logrado desplegar nuestra aplicación PetClinic en contenedores Docker de acuerdo a lo solicitado en la última clase, utilizando GitHub Container Registry (GHCR) y Azure Container Registry (ACR). Lo que nos permite tener nuestra aplicación empaquetada y lista para ser ejecutada en entornos de contenedores.
 
 ### Proceso de despliegue
 
