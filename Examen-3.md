@@ -19,3 +19,5 @@ Utilizamos GitHub Actions para construir y desplegar la aplicación PetClinic. A
 - **GitHub Actions - Build and deploy PetClinic app to Azure Web App**: completándose en aproximadamente 4 minutos.
 
 - **GitHub Actions - Build and deploy PetClinic app to Azure Web App - gdlfsamuelemmanuel / deploy**: finalizando en alrededor de 30 segundos.
+
+## LAS INSTRUCCIONES PARA PULLEAR LAS IMAGENES CONTENERIZADAS DESDE GHCR O AZCR ESTÁN EN EL README EN LA SECCIÓN DE BUILD COINTAINER
