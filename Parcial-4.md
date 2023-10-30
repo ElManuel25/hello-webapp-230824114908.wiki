@@ -39,3 +39,10 @@ Support |   |    Support |   | $0,00 / $0,00
 </body>
 
 </html>
+
+Hemos seleccionado un nivel Basic con una instancia B1 que proporciona 1 núcleo, 1.75 GB de RAM y 10 GB de almacenamiento, ya que esto es suficiente para alojar la aplicación PetClinic y manejar el tráfico esperado. A su vez, al ser Azure App Service una opción sólida para alojar aplicaciones web, elección de la región en Germany West Central garantiza que los usuarios en Alemania tengan una baja latencia, lo cual mejora la experiencia de estos. Tambien, el nivel Basic es adecuado para aplicaciones pequeñas a medianas y ofrece una solución rentable. Con una estimación mensual de $13.15, este servicio es una muy buena elección económica para alojar nuestra app.
+
+Tambien hemos seleccionado una implementación de servidor único en el nivel de uso general con 1 Gen 5 (2 vCore) y se ha considerado el almacenamiento de 5 GiB con 100 GiB de almacenamiento de copia de seguridad adicional con redundancia LRS, ya que para una aplicación como PetClinic, que almacena datos de usuarios y mascotas, es muy importante contar con una base de datos que sea segura y confiable. En este caso, Azure Database for PostgreSQL es una base de datos que ofrece alta aquello que buscamos, seguridad y confiabilidad.
+
+Por último, seleccionamos un clúster estándar con 1 nodo DS2 v2 (2 vCPU, 7 GB de RAM) y un disco de sistema operativo administrado,
+Porque Azure Kubernetes Service es una excelente opción en caso de que nuestra app se ejecute en contenedores, lo cual si sucede. También podemos ver que AKS proporciona buena escalabilidad y administración de contenedores Docker. Además que, al haber elegido Germany West Central, favorece una vez más el plus de baja latencia para los usuarios en Alemania. Con una estimación mensual de $170.69, nos parece una inversión adecuada para ayudar a garantizar la escalabilidad y el rendimiento de la app.
